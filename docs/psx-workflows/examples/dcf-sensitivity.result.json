@@ -1,0 +1,109 @@
+{
+  "workflow": "dcf-sensitivity",
+  "status": "research draft",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "results": {
+    "terminal_EV_PKRm": "1.1E+3",
+    "EV_PKRm": "1.1E+3",
+    "equity_PKRm": "1000",
+    "value_PKR_per_share": "10",
+    "upside_fraction": "0.111111111111111111111111111",
+    "sensitivity": [
+      {
+        "wacc": "0.10",
+        "growth": "0",
+        "PKR_per_share": "10"
+      },
+      {
+        "wacc": "0.10",
+        "growth": "0.01",
+        "PKR_per_share": "11.22222222222222222222222222"
+      },
+      {
+        "wacc": "0.11",
+        "growth": "0",
+        "PKR_per_share": "9"
+      },
+      {
+        "wacc": "0.11",
+        "growth": "0.01",
+        "PKR_per_share": "10"
+      }
+    ]
+  },
+  "missing": [],
+  "evidence": {
+    "year_one_fcff": {
+      "value": "110",
+      "unit": "PKRm",
+      "source": "I1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "wacc": {
+      "value": "0.10",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "growth": {
+      "value": "0",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "net_debt": {
+      "value": "100",
+      "unit": "PKRm",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "other_claims": {
+      "value": "0",
+      "unit": "PKRm",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "shares": {
+      "value": "100",
+      "unit": "million shares",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "spot": {
+      "value": "9",
+      "unit": "PKR/share",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "stress_growth": {
+      "value": "0.01",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "stress_wacc": {
+      "value": "0.11",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    }
+  }
+}

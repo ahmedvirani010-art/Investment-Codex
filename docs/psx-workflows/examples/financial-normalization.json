@@ -1,0 +1,38 @@
+{
+  "workflow": "financial-normalization",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "facts": {
+    "reported_attributable_pat": {
+      "value": "485",
+      "unit": "PKRm",
+      "source": "N1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "signed_pretax_adjustment": {
+      "value": "-10",
+      "unit": "PKRm",
+      "source": "N1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "signed_tax_effect_on_pat": {
+      "value": "2",
+      "unit": "PKRm",
+      "source": "N1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "weighted_shares": {
+      "value": "100",
+      "unit": "million shares",
+      "source": "N1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    }
+  }
+}

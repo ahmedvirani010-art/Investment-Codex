@@ -1,0 +1,69 @@
+{
+  "workflow": "bank-preview",
+  "status": "research draft",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "results": {
+    "attributable_PAT_PKRm": "480",
+    "EPS_PKR": "4.8",
+    "difference_to_house_PKR": "0.30"
+  },
+  "missing": [],
+  "evidence": {
+    "spread": {
+      "value": "900",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "fees": {
+      "value": "150",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "provisions": {
+      "value": "70",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "costs": {
+      "value": "300",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "tax": {
+      "value": "200",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "shares": {
+      "value": "100",
+      "unit": "million shares",
+      "source": "B2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "house_eps": {
+      "value": "4.50",
+      "unit": "PKR/share",
+      "source": "B3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    }
+  }
+}

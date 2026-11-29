@@ -1,0 +1,27 @@
+{
+  "workflow": "quarter-bridge",
+  "status": "research draft",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "results": {
+    "quarter_PAT_PKRm": "28"
+  },
+  "missing": [],
+  "evidence": {
+    "current_cumulative_pat": {
+      "value": "40",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "FY2026/2QYTD",
+      "basis": "standalone"
+    },
+    "preceding_cumulative_pat": {
+      "value": "12",
+      "unit": "PKRm",
+      "source": "B1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "FY2026/1QYTD",
+      "basis": "standalone"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "opening_cash": {
+    "value": 10,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "opening_ppe": {
+    "value": 60,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "opening_nwc": {
+    "value": 30,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "opening_debt": {
+    "value": 40,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "opening_equity": {
+    "value": 60,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "sales": {
+    "value": 100,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "cash_operating_cost": {
+    "value": 70,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "depreciation": {
+    "value": 5,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "interest": {
+    "value": 3,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "tax": {
+    "value": 4,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "capex": {
+    "value": 8,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "increase_nwc": {
+    "value": 2,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "net_borrowing": {
+    "value": 1,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  },
+  "dividends": {
+    "value": 4,
+    "source": "S1 synthetic standalone FY26 PKRm"
+  }
+}

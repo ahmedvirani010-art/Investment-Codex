@@ -1,0 +1,46 @@
+{
+  "workflow": "cash-offer",
+  "status": "research draft",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "results": {
+    "completion_return": "0.2",
+    "failure_return": "-0.2",
+    "weighted_return": "0.04",
+    "break_even_probability": "0.5"
+  },
+  "missing": [],
+  "evidence": {
+    "spot": {
+      "value": "100",
+      "unit": "PKR/share",
+      "source": "E2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "offer": {
+      "value": "120",
+      "unit": "PKR/share",
+      "source": "E1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "failure": {
+      "value": "80",
+      "unit": "PKR/share",
+      "source": "E2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "completion_probability": {
+      "value": "0.6",
+      "unit": "fraction",
+      "source": "E3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    }
+  }
+}

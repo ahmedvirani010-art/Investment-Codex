@@ -1,0 +1,38 @@
+{
+  "workflow": "cash-offer",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "facts": {
+    "spot": {
+      "value": "100",
+      "unit": "PKR/share",
+      "source": "E2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "offer": {
+      "value": "120",
+      "unit": "PKR/share",
+      "source": "E1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "failure": {
+      "value": "80",
+      "unit": "PKR/share",
+      "source": "E2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "completion_probability": {
+      "value": ".6",
+      "unit": "fraction",
+      "source": "E3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    }
+  }
+}

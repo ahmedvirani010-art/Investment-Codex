@@ -1,0 +1,19 @@
+{
+  "workflow": "liquidity",
+  "status": "research draft",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "results": {
+    "weight": null,
+    "liquidation_days": null,
+    "portfolio_return_contribution": null,
+    "hedge_quantity": null
+  },
+  "missing": [
+    "daily_turnover",
+    "participation",
+    "portfolio_nav",
+    "position",
+    "position_return"
+  ],
+  "evidence": {}
+}

@@ -46,7 +46,7 @@ Use psx-watchlist-manager if installed. Define a dated eligible universe and ben
 
 ### Public Equity Investing
 
-Use psx-orchestrator if installed. Select the narrowest route below. For multi-stage requests pass sourced evidence and model versions to the next owner. Resolve index membership at the analysis date and distinguish index returns from issuer returns.
+Use psx-orchestrator if installed. Select the narrowest matching route. For multi-stage requests pass sourced evidence and model versions to the next owner. Resolve index membership at the analysis date and distinguish index returns from issuer returns.
 
 ### Thesis Tracker
 
@@ -55,3 +55,13 @@ Use psx-watchlist-manager if installed. Start with dated thesis and prior status
 ### User Context
 
 Use psx-orchestrator if installed. Use supplied mandate, time horizon and reporting preferences for this request. Recover holdings and assumptions from their designated owners. Do not create another profile or schedule.
+
+## Local outputs
+
+- [Earnings Deep Dive template](../../../docs/psx-workflows/templates.md#earnings-deep-dive)
+- [Economic Impact Report template](../../../docs/psx-workflows/templates.md#economic-impact-report)
+- [Financials Normalizer template](../../../docs/psx-workflows/templates.md#financials-normalizer)
+- [Idea Generation template](../../../docs/psx-workflows/templates.md#idea-generation)
+- [Thesis Tracker template](../../../docs/psx-workflows/templates.md#thesis-tracker)
+
+Use the [offline analyst tools](../../../docs/psx-workflows/README.md) for supported calculations and XLSX operations.

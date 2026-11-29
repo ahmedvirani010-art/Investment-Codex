@@ -1,0 +1,78 @@
+{
+  "workflow": "dcf-sensitivity",
+  "cutoff": "2026-09-30T16:00:00+05:00",
+  "facts": {
+    "year_one_fcff": {
+      "value": "110",
+      "unit": "PKRm",
+      "source": "I1",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "wacc": {
+      "value": ".10",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "growth": {
+      "value": "0",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "net_debt": {
+      "value": "100",
+      "unit": "PKRm",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "other_claims": {
+      "value": "0",
+      "unit": "PKRm",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "shares": {
+      "value": "100",
+      "unit": "million shares",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "spot": {
+      "value": "9",
+      "unit": "PKR/share",
+      "source": "I3",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "stress_growth": {
+      "value": ".01",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    },
+    "stress_wacc": {
+      "value": ".11",
+      "unit": "fraction",
+      "source": "I2",
+      "published": "2026-09-30T16:00:00+05:00",
+      "period": "2026-Q3",
+      "basis": "standalone"
+    }
+  }
+}

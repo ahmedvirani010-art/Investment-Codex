@@ -12,3 +12,7 @@ When available, use psx-news-monitor for its owned inputs. Use the [checkout met
 List ticker, announcement, source, confirmation status, announcement/ex/record/payment dates as applicable, expected decision and next check. Keep estimated dates distinct. Sort upcoming events by Karachi date and identify conflicts or postponements.
 
 Return the requested artifact with a dated source register and any unresolved inputs.
+
+## Local outputs
+
+- [Catalyst Calendar template](../../../docs/psx-workflows/templates.md#catalyst-calendar)

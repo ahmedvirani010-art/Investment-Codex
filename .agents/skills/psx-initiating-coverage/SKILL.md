@@ -12,3 +12,7 @@ When available, use sector-analysis for its owned inputs. Use the [checkout meth
 Build a business and accounting profile, sector economics, historical KPIs and driver-based forecast. Compare peers and base/downside valuations at dated spot. Set out differentiated thesis, evidence against it, catalyst dates, risks, and coverage triggers. Identify missing exhibits or model links.
 
 Return the requested artifact with a dated source register and any unresolved inputs.
+
+## Local outputs
+
+- [Initiating Coverage template](../../../docs/psx-workflows/templates.md#initiating-coverage)
